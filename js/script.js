@@ -43,7 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // DESPLAZAMIENTO SUAVE (Smooth Scroll)
   // Maneja offset para barra fija
   // ==========================================
-  const smoothScrollLinks = document.querySelectorAll('.nav-links a, .pixel-btn[href^="#"]');
+  const smoothScrollLinks = document.querySelectorAll('.nav-links a, .pixel-btn[href^="#"], .services-cta-link[href^="#"]');
   
   smoothScrollLinks.forEach(link => {
     link.addEventListener('click', (e) => {
